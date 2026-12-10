@@ -5,7 +5,68 @@
 <link>https://www.nikkei.com/pressrelease/</link>
 <description>日本経済新聞 プレスリリース一覧から生成したRSSフィード</description>
 <language>ja</language>
-<lastBuildDate>Thu, 10 Dec 2026 02:45:14 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 03:15:14 +0000</lastBuildDate>
+<item>
+<title>はせがわ、「お仏壇のはせがわ ご供養白書2026」を発表</title>
+<link>https://www.nikkei.com/article/DGXZRSP716532_Q6A211C2000000/</link>
+<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716532_Q6A211C2000000/</guid>
+<pubDate>Thu, 10 Dec 2026 03:11:26 +0000</pubDate>
+</item>
+<item>
+<title>Looop、業務効率化を目的としたAIの利用においてAIマネジメントシステムの国際規格認証を取得</title>
+<link>https://www.nikkei.com/article/DGXZRSP716531_Q6A211C2000000/</link>
+<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716531_Q6A211C2000000/</guid>
+<pubDate>Thu, 10 Dec 2026 03:11:22 +0000</pubDate>
+</item>
+<item>
+<title>オトバンク、「クリスマスに贈りたいオーディオブック調査」の結果を発表</title>
+<link>https://www.nikkei.com/article/DGXZRSP716530_Q6A211C2000000/</link>
+<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716530_Q6A211C2000000/</guid>
+<pubDate>Thu, 10 Dec 2026 03:07:26 +0000</pubDate>
+</item>
+<item>
+<title>Sansan、「＜AI時代に求められる力＞経営層・学生調査」の結果を発表</title>
+<link>https://www.nikkei.com/article/DGXZRSP716529_Q6A211C2000000/</link>
+<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716529_Q6A211C2000000/</guid>
+<pubDate>Thu, 10 Dec 2026 03:05:30 +0000</pubDate>
+<category>情報・通信</category>
+</item>
+<item>
+<title>富士経済、太陽電池と関連ビジネスの市場調査結果を発表</title>
+<link>https://www.nikkei.com/article/DGXZRSP716527_Q6A211C2000000/</link>
+<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716527_Q6A211C2000000/</guid>
+<pubDate>Thu, 10 Dec 2026 02:57:26 +0000</pubDate>
+</item>
+<item>
+<title>東京建物、千葉県野田市で「T-LOGI柏・野田」が着工</title>
+<link>https://www.nikkei.com/article/DGXZRSP716528_Q6A211C2000000/</link>
+<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716528_Q6A211C2000000/</guid>
+<pubDate>Thu, 10 Dec 2026 02:51:26 +0000</pubDate>
+</item>
+<item>
+<title>エレコム、和歌山市と「保健医療・健康推進に向けた連携協力に関する協定」を締結</title>
+<link>https://www.nikkei.com/article/DGXZRSP716524_Q6A211C2000000/</link>
+<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716524_Q6A211C2000000/</guid>
+<pubDate>Thu, 10 Dec 2026 02:49:27 +0000</pubDate>
+</item>
+<item>
+<title>日立建機、筑波大のAIオープンイノベーション拠点に参画</title>
+<link>https://www.nikkei.com/article/DGXZRSP716525_Q6A211C2000000/</link>
+<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716525_Q6A211C2000000/</guid>
+<pubDate>Thu, 10 Dec 2026 02:49:27 +0000</pubDate>
+</item>
+<item>
+<title>荏原、エネルギーカンパニーがブラジルの再生可能燃料プラント向けリサイクルガスコンプレッサを受注</title>
+<link>https://www.nikkei.com/article/DGXZRSP716526_Q6A211C2000000/</link>
+<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716526_Q6A211C2000000/</guid>
+<pubDate>Thu, 10 Dec 2026 02:49:24 +0000</pubDate>
+</item>
+<item>
+<title>ローム、「Solist-AI」を手軽に評価できるスタータキット「SK-AD06-D63Q2557TB」を販売開始</title>
+<link>https://www.nikkei.com/article/DGXZRSP716523_Q6A211C2000000/</link>
+<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716523_Q6A211C2000000/</guid>
+<pubDate>Thu, 10 Dec 2026 02:45:28 +0000</pubDate>
+</item>
 <item>
 <title>SCSK、金融機関・企業の業務システムとSwift APIサービスをつなぐ「PIACE Gateway」を提供</title>
 <link>https://www.nikkei.com/article/DGXZRSP716522_Q6A211C2000000/</link>
@@ -69,67 +130,6 @@
 <guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716513_Q6A211C2000000/</guid>
 <pubDate>Thu, 10 Dec 2026 01:55:28 +0000</pubDate>
 <category>情報・通信</category>
-</item>
-<item>
-<title>NEC、総務省の「高信頼データ連携基盤構築事業」に参画し「データ信用保証機構」の設計から実証・社会実装までの取組を開始</title>
-<link>https://www.nikkei.com/article/DGXZRSP716510_Q6A211C2000000/</link>
-<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716510_Q6A211C2000000/</guid>
-<pubDate>Thu, 10 Dec 2026 01:55:27 +0000</pubDate>
-</item>
-<item>
-<title>システムインテグレータ、「プロジェクトマネジメント実態調査 2026」を公開</title>
-<link>https://www.nikkei.com/article/DGXZRSP716512_Q6A211C2000000/</link>
-<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716512_Q6A211C2000000/</guid>
-<pubDate>Thu, 10 Dec 2026 01:51:26 +0000</pubDate>
-<category>情報・通信</category>
-</item>
-<item>
-<title>松屋フーズ、「松屋」で「うまトマバジルチキン」を発売</title>
-<link>https://www.nikkei.com/article/DGXZRSP716511_Q6A211C2000000/</link>
-<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716511_Q6A211C2000000/</guid>
-<pubDate>Thu, 10 Dec 2026 01:49:26 +0000</pubDate>
-</item>
-<item>
-<title>スペースデータ、IHI・IHIインフラスクエアと若戸大橋でSAR衛星を活用した吊橋モニタリングの技術実証を開始</title>
-<link>https://www.nikkei.com/article/DGXZRSP716509_Q6A211C2000000/</link>
-<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716509_Q6A211C2000000/</guid>
-<pubDate>Thu, 10 Dec 2026 01:43:27 +0000</pubDate>
-</item>
-<item>
-<title>ALSI、「ALSIゼロトラストソリューション」で国産SASEソリューション「KAMOME SASE」を提供開始</title>
-<link>https://www.nikkei.com/article/DGXZRSP716506_Q6A211C2000000/</link>
-<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716506_Q6A211C2000000/</guid>
-<pubDate>Thu, 10 Dec 2026 01:41:30 +0000</pubDate>
-</item>
-<item>
-<title>シスコ、日本市場向けに「Sovereign Critical Infrastructure」を発表</title>
-<link>https://www.nikkei.com/article/DGXZRSP716508_Q6A211C2000000/</link>
-<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716508_Q6A211C2000000/</guid>
-<pubDate>Thu, 10 Dec 2026 01:41:25 +0000</pubDate>
-</item>
-<item>
-<title>東北大と東北医科薬科大、妊娠高血圧症候群と5歳時の子どもの神経発達との関連を明らかに</title>
-<link>https://www.nikkei.com/article/DGXZRSP716507_Q6A211C2000000/</link>
-<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716507_Q6A211C2000000/</guid>
-<pubDate>Thu, 10 Dec 2026 01:39:21 +0000</pubDate>
-</item>
-<item>
-<title>PeopleX、「PeopleX AIロープレ」で発言に応じてAIの心証・反応が変化する「親密度」機能などを追加</title>
-<link>https://www.nikkei.com/article/DGXZRSP716498_Q6A211C2000000/</link>
-<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716498_Q6A211C2000000/</guid>
-<pubDate>Thu, 10 Dec 2026 01:29:22 +0000</pubDate>
-</item>
-<item>
-<title>イーオン、リモート接客サービスのトライアルを実施</title>
-<link>https://www.nikkei.com/article/DGXZRSP716505_Q6A211C2000000/</link>
-<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716505_Q6A211C2000000/</guid>
-<pubDate>Thu, 10 Dec 2026 01:27:33 +0000</pubDate>
-</item>
-<item>
-<title>リコー、「RICOH Innovation Fund II」を通じ米Noble Machinesへ出資</title>
-<link>https://www.nikkei.com/article/DGXZRSP716503_Q6A211C2000000/</link>
-<guid isPermaLink="true">https://www.nikkei.com/article/DGXZRSP716503_Q6A211C2000000/</guid>
-<pubDate>Thu, 10 Dec 2026 01:25:25 +0000</pubDate>
 </item>
 </channel>
 </rss>
